@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Mostafa Ahmed 👋
+**AI & Machine Learning Engineer** | Building end-to-end ML models, predictive systems, and autonomous AI agents.
 
-<!--
-**M0stafa-Ai-dev/M0stafa-Ai-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 **Training:** ITI (AI Agents) | NTI (Machine Learning for Data Analysis)
+- 🚀 **Focus:** Predictive Modeling, LLM Agents, and Production ML APIs
+- 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/mostafa-ahmed-ml)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Core Tech Stack
+**Languages:** Python, SQL  
+**ML & AI:** Scikit-Learn, Pandas, NumPy, LLM Agents  
+**Deployment & Tools:** REST APIs, Git, GitHub
+
+---
+
+### 📌 Featured Projects
+1. **[EPL-Predictor](https://github.com/M0stafa-Ai-dev/EPL-Predictor)** — End-to-end ML web application and API predicting English Premier League outcomes.
+2. **[Customer Churn Prediction](https://github.com/M0stafa-Ai-dev/customer-churn-ml-project)** — Data analysis and machine learning pipeline identifying high-risk churn segments.
+3. **Sayarati Predictive Maintenance** *(Uploading Soon)* — Proactive vehicle maintenance system predicting component failures before they occur.
+4. **AI Tools Digest Agent** *(Uploading Soon)* — Automated AI agent that curates and emails updates on the latest AI tools.
