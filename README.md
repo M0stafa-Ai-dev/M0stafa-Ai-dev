@@ -8,9 +8,10 @@
 ---
 
 ### 🛠️ Core Tech Stack
-**Languages:** Python, SQL  
-**ML & AI:** Scikit-Learn, Pandas, NumPy, LLM Agents  
-**Deployment & Tools:** REST APIs, Git, GitHub
+**Languages:** Python, TypeScript, SQL  
+**ML & AI:** XGBoost, Scikit-Learn, SciPy, Pandas, NumPy, Statistical Modeling (Dixon-Coles, Monte Carlo), LLM Agents  
+**Backend & Deployment:** FastAPI, Uvicorn, Pydantic, REST APIs, Git, GitHub  
+**Frontend:** Next.js, React, Tailwind CSS
 
 ---
 
