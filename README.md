@@ -1,21 +1,31 @@
 # Hi, I'm Mostafa Ahmed 👋
-**AI & Machine Learning Engineer** | Building end-to-end ML models, predictive systems, and autonomous AI agents.
+**AI & Machine Learning Engineer** | Building autonomous LLM agents, RAG systems, and production end-to-end ML applications.
 
 - 🎓 **Training:** ITI (AI Agents) | NTI (Machine Learning for Data Analysis)
-- 🚀 **Focus:** Predictive Modeling, LLM Agents, and Production ML APIs
+- 🚀 **Focus:** Agentic Workflows (LangGraph), Production ML APIs, Predictive Modeling & Data Pipelines
 - 📫 **Connect:** [LinkedIn](https://www.linkedin.com/in/mostafa-ahmed-ml)
 
 ---
 
 ### 🛠️ Core Tech Stack
-**Languages:** Python, TypeScript, SQL  
-**ML & AI:** XGBoost, Scikit-Learn, SciPy, Pandas, NumPy, Statistical Modeling (Dixon-Coles, Monte Carlo), LLM Agents  
-**Backend & Deployment:** FastAPI, Uvicorn, Pydantic, REST APIs, Git, GitHub  
-**Frontend:** Next.js, React, Tailwind CSS
+- **Languages:** Python, TypeScript, SQL
+- **AI & Agents:** LangGraph, LangChain, Groq, OpenAI, RAG (TF-IDF / Vector Retrieval), Structured LLM Outputs
+- **Machine Learning & Data:** XGBoost, Scikit-Learn, SciPy, Pandas, NumPy, Statistical Modeling (Dixon-Coles, Monte Carlo)
+- **Backend & Databases:** FastAPI, Uvicorn, Pydantic, PostgreSQL, SQLAlchemy, Alembic, REST APIs, JWT Auth
+- **Frontend & Automation:** Next.js, React, Tailwind CSS, n8n Webhooks, Pytest, Git & GitHub
+
 ---
 
 ### 📌 Featured Projects
-1. **[EPL-Predictor](https://github.com/M0stafa-Ai-dev/EPL-Predictor)** — End-to-end ML web application and API predicting English Premier League outcomes.
-2. **[Customer Churn Prediction](https://github.com/M0stafa-Ai-dev/customer-churn-ml-project)** — Data analysis and machine learning pipeline identifying high-risk churn segments.
-3. **Sayarati Predictive Maintenance** *(Uploading Soon)* — Proactive vehicle maintenance system predicting component failures before they occur.
-4. **AI Tools Digest Agent** *(Uploading Soon)* — Automated AI agent that curates and emails updates on the latest AI tools.
+
+1. **[AI Intelligence Platform](https://github.com/M0stafa-Ai-dev/ai-intelligence-platform)**  
+   End-to-end AI trend detection and research platform powered by a loop-capped **LangGraph** tool-calling agent, local **RAG**, **FastAPI**, **PostgreSQL**, and **n8n** alerting across 5 live data sources (arXiv, GitHub, HN, Reddit, RSS).
+
+2. **[EPL Predictor (2026–27)](https://github.com/M0stafa-Ai-dev/EPL-Predictor)**  
+   Full-stack Premier League match predictor and 10,000-run Monte Carlo season simulator combining a hybrid **Dixon-Coles + XGBoost** model (23 engineered features), a **FastAPI** backend, and a **Next.js** analytics frontend.
+
+3. **[Diabetes Risk Prediction Web App](https://github.com/M0stafa-Ai-dev/diabetes-prediction-ml)**  
+   End-to-end classification pipeline and web app trained on 96,146 cleaned patient records, achieving **96.99% accuracy** and **0.9756 ROC-AUC** with **XGBoost** alongside visual EDA and confusion matrix comparisons.
+
+4. **[E-Commerce Customer Churn Prediction](https://github.com/M0stafa-Ai-dev/customer-churn-ml-project)**  
+   Machine learning and exploratory data analysis pipeline identifying high-risk e-commerce churn segments with serialized scaling and inference artifacts.
